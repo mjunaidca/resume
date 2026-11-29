@@ -1,95 +1,68 @@
-# Junaid [LAST NAME]
+# Muhammad Junaid
 
-**AI Developer · LLM Agents & Model Context Protocol (MCP) Apps**
+**AI Engineer · Agentic Systems & MCP Servers / Apps**
 
-[City, Country] · [email@example.com] · [+00 000 000 0000]
-[GitHub: github.com/mjunaidca](https://github.com/mjunaidca) · [LinkedIn: linkedin.com/in/YOUR-HANDLE] · [Portfolio: your-site.dev]
+[City, Country] · [email] · [phone] · [github.com/mjunaidca](https://github.com/mjunaidca) · [linkedin.com/in/mrjunaid](https://www.linkedin.com/in/mrjunaid) · [youtube.com/@aimjs](https://www.youtube.com/@aimjs)
 
 ---
 
 ## Summary
 
-AI Developer focused on building LLM-powered applications and agentic tools, currently specializing in the **Model Context Protocol (MCP)**: designing MCP servers that expose tools, resources, and prompts to AI assistants, and building MCP Apps that bring interactive UI into the conversation. Comfortable across the stack from prompt and tool design to APIs, auth, and deployment. Learns in public and ships small, working tools quickly.
-
-> *[Optional: add one line with a concrete result, e.g. "Built N MCP servers used by X people" or "Cut a manual workflow from Y hours to Z minutes with an agent."]*
-
----
-
-## Technical Skills
-
-| Area | Skills |
-|---|---|
-| **AI & LLMs** | Claude API / Anthropic SDK, OpenAI API, prompt engineering, tool/function calling, structured outputs, RAG, embeddings, evals |
-| **Agents** | Agent loops, multi-step tool use, Claude Agent SDK, OpenAI Agents SDK, LangGraph *[keep only what you've used]* |
-| **Model Context Protocol** | MCP servers (tools, resources, prompts), MCP Apps (interactive UI), stdio & Streamable HTTP transports, OAuth for remote servers, MCP Inspector |
-| **Languages** | Python, TypeScript / JavaScript *[add or remove]* |
-| **Backend & APIs** | FastAPI, Node.js, REST, JSON Schema, Pydantic / Zod |
-| **Frontend** | React, Next.js, HTML/CSS *[add or remove]* |
-| **Data** | PostgreSQL, vector databases (e.g. pgvector) *[add or remove]* |
-| **DevOps & Tools** | Git & GitHub, Docker, GitHub Actions, Vercel / cloud deploys, Linux |
+AI engineer who builds governed, measurable AI agents and the MCP servers and apps that connect them to real systems. Shipped an OAuth 2.0 MCP server inside a 5-service Kubernetes platform backed by 250+ CI tests. Maintains open-source agent tooling with 150+ GitHub stars. Faculty at Panaversity and PIAIC, teaching developers to ship AI-native products with spec-driven development.
 
 ---
 
 ## Projects
 
-### [Project Name: MCP Server for X]
-*[TypeScript or Python] · MCP SDK · [Other tech]* · [github.com/mjunaidca/REPO]
-- Built an MCP server that exposes **[N] tools** letting AI assistants **[what it does, e.g. query a database / manage tasks / call an API]**.
-- Designed clear tool schemas and descriptions so models pick the right tool with fewer errors.
-- Supports **[stdio / remote Streamable HTTP]** transport; tested with MCP Inspector and **[Claude Desktop / Claude Code / other client]**.
+**TaskFlow: Human + Agent Task Orchestration** · *Python, FastAPI, Next.js 16, MCP, OpenAI Agents SDK, Dapr, AKS* · [repo](https://github.com/mjunaidca/taskforce) · [live](https://avixato.com/)
+- Built a multi-tenant platform where humans and AI agents (Claude Code, Gemini, Qwen) share projects, delegate subtasks to each other, and leave a full audit trail.
+- Exposed the platform to any coding agent through an **OAuth 2.0–compliant MCP server**, with a ChatKit generative-UI chat front end.
+- Ran 5 microservices on Azure AKS with Dapr sidecars and Neon Postgres; delivered from 19 specs with 250+ CI tests and zero-touch CD.
 
-### [Project Name: MCP App with Interactive UI]
-*TypeScript · MCP Apps · React* · [link]
-- Built an MCP App that renders an **interactive [dashboard / form / chart]** inside the chat instead of plain text.
-- Wired UI actions back to server tools so users can **[filter, edit, approve]** without leaving the conversation.
-- **[Result: e.g. "Demoed to N people", "Used in my daily workflow"]**
+**MCP Apps with Interactive Widgets** · *Python, MCP, ChatGPT Apps SDK* · [repo](https://github.com/mjunaidca/openai-apps-sdk-book-reader)
+- Built MCP servers that return structured data for the model plus HTML widgets rendered inside the chat: a book reader and a task manager.
+- Wrote a step-by-step guide (local server → tunnel → registered app) so other developers can reproduce it in minutes.
 
-### [Project Name: AI Agent for Y]
-*Python · [Agent SDK] · [LLM]* · [link]
-- Built an agent that **[goal, e.g. researches a topic and drafts a report / triages GitHub issues]** using multi-step tool calls.
-- Added guardrails, retries, and logging to keep runs reliable and debuggable.
-- **[Metric: time saved, accuracy, users]**
+**Polymarket Agent Skills** · *Python, Agent Skills spec* · [repo](https://github.com/mjunaidca/polymarket-skills) · **101★, 13 forks**
+- Designed 6 composable skills (scan → analyze → advise → paper-trade → execute) usable by Claude Code, Codex, Cursor and other SKILL.md agents.
+- Made it paper-trading-first and security-audited: live trades need a wallet and an explicit human opt-in.
 
-### [Project Name: RAG / LLM App]
-*[Tech stack]* · [link]
-- **[One line on what it does and who it is for]**
-- **[One line on a technical decision you're proud of]**
+**Appointment Booking Agent** · *LangGraph, Composio, Gemini, Bland.ai, Next.js 15* · [repo](https://github.com/mjunaidca/appointment-agent) · **52★, 15 forks**
+- Built a voice-enabled agent that checks availability, books in Google Calendar, drafts Gmail confirmations and places a confirmation call.
+- Deployed on LangGraph Cloud and Vercel, with LangSmith tracing and LLM unit tests.
+
+**RoboLearn: AI-Native Textbook Platform** · *TypeScript, RAG, Better-Auth SSO, ChatKit* · [repo](https://github.com/mjunaidca/robolearn) · [live](https://mjunaidca.github.io/robolearn/)
+- Shipped a 4-module book with a context-aware RAG chat, SSO onboarding, per-user content personalization and English/Urdu translation in **48 hours**.
+
+**More agent tooling:** [Graphiti Memory MCP Server](https://github.com/mjunaidca/graphiti_memory_mcp_server) (knowledge-graph memory over stateless Streamable HTTP) · [junaid-tutor](https://github.com/mjunaidca/junaid-tutor) (Claude Code plugin: skill plus remote OAuth MCP server) · [mjs-agent-skills](https://github.com/mjunaidca/mjs-agent-skills) (22 skills with usage-tracking hooks, 27★) · [Claude Code observability hooks](https://github.com/mjunaidca/claude-observability-guardrails-hooks) · [LangMem adapter for OpenAI Agents SDK](https://github.com/mjunaidca/langmem-openaiagents-adapter)
 
 ---
 
 ## Experience
 
-### [Job Title] · [Company Name]
-*[City / Remote] · [Mon YYYY] – [Present / Mon YYYY]*
-- **[Action verb] [what you built or improved] [using what], [resulting in measurable impact].**
-- **[Second achievement]**
-- **[Third achievement]**
+**Faculty, Agentic AI** · Panaversity · *[Mon YYYY] – Present*
+- Teaches AI-native development with Spec-Driven Development and Reusable Intelligence (SDD-RI), covering agents, MCP, Kubernetes and Dapr. *[Add a number: cohort size, students taught.]*
+- Contributor to [SpecKit Plus](https://github.com/panaversity/spec-kit-plus), an open-source SDD-RI framework, and the [AI-Native Book](https://ai-native.panaversity.org/). *[Say exactly what you built.]*
 
-### [Job Title] · [Company Name]
-*[City / Remote] · [Mon YYYY] – [Mon YYYY]*
-- **[Achievement]**
-- **[Achievement]**
+**Faculty** · PIAIC · *[Mon YYYY] – [Mon YYYY / Present]*
+- *[What you taught, and how many students.]*
 
-> *No formal AI role yet? Replace this section with "Freelance / Open Source" work, or move Projects above it, which this layout already does.*
+**Python Instructor (Section Leader)** · Stanford Code in Place · *2024*
+- *[Confirm the title. Add section size.]*
+
+**[Job Title]** · [Company] · *[Mon YYYY] – [Mon YYYY]* *(add any industry or freelance roles)*
 
 ---
+
+## Skills
+
+**Languages:** Python, TypeScript
+**Agents & LLMs:** OpenAI Agents SDK, Google ADK, LangGraph, A2A protocol, Agent Skills, RAG, LangSmith
+**MCP:** Servers (tools, resources, prompts), MCP Apps / widgets, Streamable HTTP, OAuth 2.0 auth
+**Backend & Web:** FastAPI, SQLModel, Next.js, ChatKit, Better-Auth
+**Infra & Data:** Docker, Kubernetes (AKS), Dapr, Kafka, Postgres (Neon, pgvector), Neo4j, Vercel, CI/CD
+**AI Dev Tools:** Claude Code (skills, hooks, plugins), Gemini CLI, Spec-Driven Development
 
 ## Education
 
-**[Degree, e.g. BS Computer Science]** · [University Name] · [YYYY – YYYY]
-
-## Certifications & Learning
-
-- **[Course or certification name]** · [Provider] · [YYYY]
-- **[Course or certification name]** · [Provider] · [YYYY]
-- Currently learning: building MCP Apps and production agent workflows
-
----
-
-## Open Source & Community *(optional)*
-
-- [Contributions to MCP / AI repos, talks, blog posts, or communities you help in]
-
-## Languages *(optional)*
-
-- [English (Professional)], [Other language (Native)]
+**[Degree]** · [University] · *[YYYY]*
